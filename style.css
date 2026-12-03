@@ -21,6 +21,38 @@ a{
     text-decoration: none;
 }
 
+input, textarea{
+    width: 100%;
+    background-color: #242424;
+    color: white;
+    outline: none;
+    border:  2px solid #c8c4cc;
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    height: 40px;
+    transition: all 300ms ease;
+}
+
+label{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input:hover, textarea:hover{
+    border-color: #3dbbff;
+}
+
+input:focus, textarea:focus{
+    border-color: #f06449;
+}
+
+textarea{
+    resize: vertical;
+    height: 50px;
+    margin-top: 8px;
+}
+
 button{
     cursor: pointer;
 }
@@ -121,6 +153,7 @@ footer{
 /* Icons */
 .click{
     transition: all 300ms ease;
+    cursor: pointer;
 }
 
 .click:hover{
@@ -286,13 +319,14 @@ height: 50px;
 .modal__half{
     width: 50%;
     padding: 40px 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
 }
 
 .modal__about{
     background-color: whitesmoke;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
 }
 
 .modal__languages{
@@ -327,8 +361,8 @@ transform: scale(1);
 }
 
 .modal__language--img{
-    width: 100%;
-    height: 60px;
+    width: 60%;
+    height: 40px;
 }
 
 .modal__contact{
@@ -344,12 +378,103 @@ transform: scale(1);
 .modal__sub-title{
     margin: 12px 0 24px 0;
     font-weight: 500;
+    font-size: 16px;
 }
 
 .modal__para{
     margin-bottom: 12px;
     line-height: 1.75;
 }
+
+.modal__overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: -1;
+}
+
+.modal__overlay--loading{
+    background-color: #1595db;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+.model__overlay--success{
+    background-color: #69c962;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    padding: 28px;
+}
+
+.modal__overlay--visible{
+    z-index: 1;
+}
+
+.modal__exit{
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: White;
+    font-size: 36px;
+    z-index: 100;
+}
+
+.fa-circle-notch{
+    animation: spinner 750ms infinite linear;
+}
+
+@keyframes spinner{
+    0% {
+        transform: rotate(0);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.form__item{
+    margin-bottom: 20px;
+}
+
+.form__submit{
+    background-color: #f06449;
+    border: 2px solid #f06449;
+    color: white;
+    font-weight: 700;
+    width: 100%;
+    max-width: 240px;
+    padding: 12px 24px;
+    font-size: 20px;
+    transition: all 300ms ease;
+}
+
+.form__submit:hover{
+    border-color: white;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.form__submit:active{
+    background-color: #f06449;
+    color: #f06449;
+}
+
+/* .form__submit::after{
+    background-color: lightgreen; <---------------------------
+} */
 
 /* Projects */
 
