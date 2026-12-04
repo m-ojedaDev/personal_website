@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mario Ojeda</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image.png" href="./assets/logo.png">
+    <link rel="icon" type="image/png" href="./assets/logo.png">
     <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
@@ -35,10 +35,10 @@
                  <li class="nav__link">
                     <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect-black">Projects</a>
                 </li>
-                <li class="nav__link">
+                <li class="nav__link" onclick="toggleModal()">
                     <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect-black">Contact</a>
                 </li>
-                <li class="nav__link click">
+                <li class="nav__link click" onclick="toggleContrast()">
                     <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect-black"><i class="fa-solid fa-circle-half-stroke"></i></a>
                 </li>
             </ul>
@@ -48,10 +48,10 @@
                 <h1 class="title">Hey <br>
                 <span class="title orange">I'm Mario</span></h1>
                 <p class="header__para">
-                    I'm a <b class="blue">Frontend Software Engineer</b> with a strong passion for building web applications with great user experiences.
+                    I'm a <strong class="blue fe-dev">Frontend Software Engineer</strong> with a strong passion for building web applications with great user experiences.
                 </p>
                 <p class="header__para">
-                    Here's a bit more <b class="blue">about me</b>.
+                    Here's a bit more <b class="blue click" onclick="toggleModal()">about me</b>.
                 </p>
                 <div class="social__list">
                     <a href="https://www.linkedin.com/in/mario-ojeda" target="_blank" class="social__link--linkedin click"><i class="fa-brands fa-square-linkedin"></i></a>
@@ -60,7 +60,7 @@
                 </div>
             </div>
         </header>
-        <button class="mail__btn click">
+        <button class="mail__btn click" onclick="toggleModal()">
             <i class="fa-solid fa-envelope"></i>
         </button>
         <a href="#projects" class="scroll">
@@ -95,6 +95,7 @@
                 </div>
             </div>
             <div class="modal__half modal__contact">
+                <i class="fa-solid fa-circle-xmark modal__exit click" onclick="toggleModal()"></i>
                 <h3 class="modal__title modal__title--contact">Let's have a chat!</h3>
                 <h4 class="modal__sub-title modal__sub-title--contact">I'm currently open to new opportunities</h4>
                 <form id="contact__form" onsubmit="contact(event)" action="">
@@ -110,17 +111,16 @@
                         <label class="form__item--label">Message</label>
                         <textarea class="input" name="message" type="text" required></textarea>
                     </div>
-                    <submit id="contact__submit" class="form__submit">
+                    <button id="contact__submit" class="form__submit">
                         Send it my way
-                    </submit>
+                    </button>
                 </form>
                 <div class="modal__overlay modal__overlay--loading">
                     <i class="fa-solid fa-circle-notch"></i>
                 </div>
-                <div class="modal__overlay model__overlay--success">
+                <div class="modal__overlay modal__overlay--success">
                     Thanks for the message, looking forward to speak with you soon!
                 </div>
-                <i class="fa-solid fa-circle-xmark modal__exit click"></i>
             </div>
         </div>
     </section>
