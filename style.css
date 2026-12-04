@@ -8,6 +8,10 @@
     font-weight: 400;
 } 
 
+html{
+    scroll-behavior: smooth;
+}
+
 li{
     list-style-type: none;
 }
@@ -63,6 +67,7 @@ section{
 }
 
 footer{
+    position: relative;
  background-color: #242424;
  display: flex;
  color: white;   
@@ -96,6 +101,11 @@ footer{
 
 .blue{
     color: #1595db;
+}
+
+.blue:hover{
+    font-size: 26px;
+    transition: font-size 300ms ease;
 }
 
 .link__hover-effect{
@@ -153,6 +163,10 @@ nav,.scroll,.header{
 
 .dark-theme section{
     background-color: #242424;
+}
+
+.dark-theme footer{
+    background-color: black;
 }
 
 .dark-theme .title.orange{
@@ -253,9 +267,6 @@ a.social__link--pdf.click:hover{
     color: #3dbbff;
 }
 
-.fe-dev{
-
-}
 
 /* End of Icons */
 
@@ -276,6 +287,10 @@ a.social__link--pdf.click:hover{
 .mail__btn:hover{
     background-color: #1595db;
     transition: background-color 300ms ease-in-out;
+}
+
+.hidden-x{
+    display: none;
 }
 
 .scroll{
@@ -650,6 +665,127 @@ color:rgb(178, 62, 255);
 .fa-file-pdf{
     color:#f06449;
 }
+
+/* Shapes */
+
+.shape{
+    position: fixed;
+}
+
+.shape--0{
+    top: 15vh;
+    left: 5vw;
+}
+
+.shape--1{
+    top: 15vh;
+    left: 50vw;
+}
+
+.shape--2{
+    top: 15vh;
+    left: 80vw;
+}
+
+.shape--3{
+    top: 50vh;
+    left: 5vw;
+}
+
+.shape--4{
+    top: 50vh;
+    left: 50vw;
+}
+
+.shape--5{
+    top: 50vh;
+    left: 80vw;
+}
+
+.shape--6{
+    top: 80vh;
+    left: 5vw;
+}
+
+.shape--7{
+    top: 80vh;
+    left: 50vw;
+}
+.shape--8{
+    top: 80vh;
+    left: 80vh;
+}
+
+/* Small phones & tablets */
+@media (max-width: 768px){
+.title{
+    font-size: 80px;
+}
+.header__para{
+    font-size: 20px;
+}
+.modal{
+    top: 0;
+    left: 0;
+    height: auto;
+    transform: none;
+    width: 100%;
+    flex-direction: column;
+    border-radius: 0;
+}
+.modal__half{
+    width: 100%;
+}
+}
+
+/* Small Phones */
+@media(max-width:480px){
+    .title{
+        font-size: 52px;
+    }
+    .header__para{
+        font-size: 18px;
+    }
+    .nav__link:first-child{
+        display: none;
+    }
+    .project__description--para{
+        display: none;
+    }
+    .project__description{
+        left: 0;
+        padding: 0;
+        width: 100%;
+        text-align: center;
+    }
+    .project__description--sub-title{
+        margin-bottom: 8px;
+    }
+    .modal__half{
+        padding: 40px;
+    }
+    .mail__btn{
+        right: 10px;
+        bottom: 14px;
+        width: 55px;
+        height: 55px;
+        background-color: #f06449;
+    }
+     .dark-theme .mail__btn{
+        background-color: #f06449;
+        color: white;
+     }
+     .shape{
+        display:none;
+     }
+     .hidden-x{
+        display: block;
+     }
+     .fa-circle-xmark{
+        color: #f06449;
+     }
+}
+
 
 /* add the box shadow when hovering over links and also add figure on the html css logos */
 /* add the after green color to the button when the user submits
