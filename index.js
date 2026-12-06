@@ -27,29 +27,28 @@ function toggleContrast() {
 
 }
 
-function contact(event) {
+async function contact(event) {
     event.preventDefault();
     const loading = document.querySelector('.modal__overlay--loading');
     const success = document.querySelector('.modal__overlay--success');
     loading.classList.add("modal__overlay--visible");
 
-    emailjs
-        .sendForm(
+    try {
+        await emailjs.sendForm(
             'service_q0819qe',
-            'template_rtnlprm',
-            event.target,
-            'ustfkhfZgW_TNfz_-'
-        )
-        .then(() => {
-            loading.classList.remove("modal__overlay--visible");
-            success.classList.add("modal__overlay--visible");
-        })
-        .catch(() => {
-            loading.classList.remove("modal__overlay--visible");
-            alert(
-                "The email service is temporarily unavailable. Please reach out to me via email at: mario_aob@yahoo.com"
-            );
-        });
+            'template_u7um64n',
+            event.currentTarget
+        );
+        success.classList.add("modal__overlay--visible");
+    } catch (error) {
+        console.error("Unable to send contact form:", error);
+        const reason = error?.text || error?.message || "Unknown error.";
+        alert(
+            `The email service could not send your message: ${reason} Please reach out to me via email at: mario_aob@yahoo.com`
+        );
+    } finally {
+        loading.classList.remove("modal__overlay--visible");
+    }
 }
 
 function toggleModal() {
