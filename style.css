@@ -480,7 +480,7 @@ transform: scale(1);
 }
 
 .modal__overlay--loading{
-    background-color: #1595db;
+    background-color: #242424;
     font-size: 50px;
 }
 
@@ -783,6 +783,12 @@ color:rgb(178, 62, 255);
      }
      .fa-circle-xmark{
         color: #f06449;
+        right: 14px;
+        top: 18px;
+     }
+     .modal__language--img{
+        width: 100%;
+        height: auto;
      }
 }
 
