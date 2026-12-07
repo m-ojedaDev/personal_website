@@ -618,6 +618,7 @@ transform: scale(1);
 
 .project__description--sub-title{
     margin-top: 8px;
+    font-size: x-large;
 }
 
 .project__description--link{
@@ -628,6 +629,7 @@ transform: scale(1);
 
 .project__description--para{
     margin: 16px 0;
+    font-size: large;
 }
 
 /* Footer */
@@ -749,26 +751,46 @@ color:rgb(178, 62, 255);
     .nav__link:first-child{
         display: none;
     }
-    .project__description--para{
-        display: none;
-    }
+
     .project__description{
+        padding: 30px;
         left: 0;
-        padding: 0;
         width: 100%;
+    }
+
+    .project__description--title{
+        font-size:22px;
+        font-weight: bolder;
+        padding-top: 8px;
+    }
+
+    .project__description--sub-title{
+        position: absolute;
+        top: 35px;
+        right: 32px;
+        font-size:medium;
+    }
+
+    .project__description--para{
+        font-size: small;
+        margin: 0;
+        padding-top: 8px;
         text-align: center;
     }
-    .project__description--sub-title{
-        margin-bottom: 8px;
+
+    .project__description--links{
+        padding: 8px 0;
+        text-align: center;
     }
+
     .modal__half{
         padding: 40px;
     }
     .mail__btn{
         right: 14px;
         bottom: 18px;
-        width: 55px;
-        height: 55px;
+        width: 50px;
+        height: 50px;
         background-color: #f06449;
     }
      .dark-theme .mail__btn{
@@ -789,6 +811,9 @@ color:rgb(178, 62, 255);
      .modal__language--img{
         width: 100%;
         height: auto;
+     }
+     .container{
+        padding-top: 0;
      }
 }
 
